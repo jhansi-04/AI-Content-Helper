@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Cohere Chatbot</title>
+</head>
+<body>
+    <h2>Ask the AI</h2>
+    <form method="post">
+        {% csrf_token %}
+        <input type="text" name="q" placeholder="Type your question..." required />
+        <button type="submit">Send</button>
+    </form>
+
+    {% if chat_response %}
+        <h3>AI Response:</h3>
+        <p>{{ chat_response }}</p>
+    {% elif error %}
+        <h3>Error:</h3>
+        <p style="color: red;">{{ error }}</p>
+    {% endif %}
+</body>
+</html>
