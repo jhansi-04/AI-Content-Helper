@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    height: 100vh;
+    background-color: #000000;
+    flex-direction: column; /* Adjust flex-direction since no side nav */
+}
+
+/* Main Content */
+.main-content {
+    padding: 20px;
+    width: 100%;
+    flex-grow: 1;
+}
+
+/* Header Section with Image */
+.header {
+    background-image: url('https://img.pikbest.com/backgrounds/20240517/cool-technology-or-webside-banner-image-blue-background-_10568916.jpg!sw800'); /* Replace with your image URL */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 36px;
+}
+
+.header p {
+    font-size: 18px;
+}
+
+
+/* Card Container */
+.form-container {
+    max-width: 700px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* Form Groups and Input Styles */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background-color: #fafafa;
+    font-size: 16px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Submit Button */
+.form-group button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.form-group button:hover {
+    background-color: #0056b3;
+}
+
+
+
+/* Card Container */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.card {
+    flex: 1 1 calc(33.333% - 20px);
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+section {
+    margin: 20px;
+}
+
+.card img {
+    width: 50%;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+}
+
+.card button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.card button:hover {
+    background-color: #0056b3;
+}
+
+
+@media (max-width: 768px) {
+    .card {
+        flex: 1 1 calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        flex: 1 1 100%;
+    }
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #343a40;
+    color: white;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+
+/* Result Section */
+.result-div {
+    background-color: #fff;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.result-div h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.output-list-1 {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.output-list-1 li {
+    margin-bottom: 10px;
+}
+
+.output-per-tot {
+    font-size: 36px;
+    font-weight: bold;
+    color: #007bff;
+}
+
+
+/* section  */
+
+/* New Section Styling */
+.new-section {
+    background-color: #ffffff; /* Dark background color */
+    color: rgb(0, 0, 0); /* White text to contrast against the black background */
+    padding: 40px 20px; /* Add padding around the content */
+    border-radius: 10px; /* Rounded corners */
+    margin-top: 30px; /* Space between this section and any other section */
+    text-align: center; /* Center the content */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Slight shadow for depth */
+}
+
+.new-section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.new-section p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.new-section ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-bottom: 30px;
+}
+
+.new-section ul li {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.cta-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.cta-button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive Design for New Section */
+@media (max-width: 768px) {
+    .new-section {
+        padding: 30px 15px; /* Adjust padding for smaller screens */
+    }
+    .cta-button {
+        padding: 10px 20px; /* Smaller buttons on mobile */
+        font-size: 16px; /* Slightly smaller font */
+    }
+}
+
+@media (max-width: 480px) {
+    .new-section {
+        padding: 20px 10px; /* Even smaller padding on very small screens */
+    }
+}

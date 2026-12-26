@@ -1,0 +1,35 @@
+<div class="tool-section">
+  <h3>Find Common Text Between Two Inputs</h3>
+  <form method="post">
+    {% csrf_token %}
+    <textarea name="text1" rows="6" placeholder="Enter first text..." style="width: 100%; padding: 10px; border-radius: 10px;"></textarea><br><br>
+    <textarea name="text2" rows="6" placeholder="Enter second text..." style="width: 100%; padding: 10px; border-radius: 10px;"></textarea><br><br>
+    <button type="submit">Find Common Text</button>
+  </form>
+
+  {% if common %}
+    <div class="result-section">
+      <h4>Common Content:</h4>
+      <div class="output-box">
+        {{ common }}
+      </div>
+    </div>
+  {% endif %}
+</div><div class="tool-section">
+  <h3>Find Common Text Between Two Inputs</h3>
+  <form method="post">
+    {% csrf_token %}
+    <textarea name="text1" rows="6" placeholder="Enter first text..." style="width: 100%; padding: 10px; border-radius: 10px;"></textarea><br><br>
+    <textarea name="text2" rows="6" placeholder="Enter second text..." style="width: 100%; padding: 10px; border-radius: 10px;"></textarea><br><br>
+    <button type="submit">Find Common Text</button>
+  </form>
+
+  {% if common %}
+    <div class="result-section">
+      <h4>Common Content:</h4>
+      <div class="output-box">
+        {{ common }}
+      </div>
+    </div>
+  {% endif %}
+</div>
